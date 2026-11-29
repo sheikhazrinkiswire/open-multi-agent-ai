@@ -21,4 +21,4 @@
     pnpm dev:ai         # OpenJarvis (python)
     pnpm new:division   # add another division app (4007-4019)
 
-DB: run db/jarvis_db.sql on the JARVIS_DB server first.
+DB: run db/jarvis_db.sql or run db/jarvis_db_basic.sqlon the JARVIS_DB server first.
